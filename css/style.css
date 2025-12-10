@@ -1,0 +1,214 @@
+/* RESET */
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: #fff;
+    background: black;
+    overflow-x: hidden;
+}
+
+/* VIDEO BACKGROUND */
+#video-background {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center bottom;
+    z-index: -1;
+    filter: brightness(60%);
+}
+
+/* NAVIGATION */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #00e5ff;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 2rem;
+    color: white;
+}
+
+/* HERO SECTION */
+#hero {
+    height: 100vh;
+    text-align: center;
+    padding-top: 25vh;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    animation: fade 2s ease forwards;
+}
+
+.hero-content p {
+    margin-top: 1rem;
+    font-size: 1.5rem;
+    margin-bottom: 3rem;
+
+}
+
+.btn {
+    margin-top: 2rem;
+    padding: 0.8rem 2rem;
+    background: #00e5ff;
+    color: #000;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+}
+
+/* SECTIONS */
+.section {
+    padding: 5rem 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 2.8rem;
+    margin-bottom: 2rem;
+}
+
+/* SKILLS */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.skills-container span {
+    background: #222;
+    padding: 1rem 1.5rem;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+.skills-container span:hover {
+    background: #00e5ff;
+    color: black;
+}
+
+/* PROJECTS GRID */
+#projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    background: #222;
+    padding: 2rem;
+    border-radius: 10px;
+    transition: transform .3s, background .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    background: #00e5ff;
+    color: black;
+}
+
+/* CONTACT FORM */
+form input, form textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #222;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+}
+
+form button {
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #000;
+}
+
+/* ANIMATIONS */
+.fade-in {
+    opacity: 0;
+    animation: fade 2s forwards ease;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* REVEAL ANIMATION ON SCROLL */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: 1s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* MOBILE NAV */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: rgba(0,0,0,0.7);
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        padding: 1rem 2rem;
+        border-radius: 10px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}

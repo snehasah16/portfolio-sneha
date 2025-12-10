@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+<!-- NAV + HERO -->
+<header id="hero">
+    <video autoplay loop muted playsinline id="video-background">
+        <source src="clouds.mp4.mp4" type="video/mp4">
+    </video>
+
+    <nav class="navbar">
+        <div class="logo">My Portfolio</div>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button class="menu-toggle" id="menu-button">☰</button>
+    </nav>
+
+    <div class="hero-content">
+        <h1 class="fade-in">Sneha Kumari Sah</h1>
+        <p class="fade-in">Frontend Developer • UI/UX Designer</p>
+        <a href="#projects" class="btn fade-in">View My Work</a>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="section reveal">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate frontend developer who enjoys designing modern, responsive, and user-friendly websites.
+        I love coding, UI/UX, and building interactive experiences.
+    </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section reveal">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Node.js</span>
+        <span>UI/UX Design</span>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section reveal">
+    <h2>Projects</h2>
+    <div id="projects-grid">
+        <div class="project-card">
+            <h3>Weather App</h3>
+            <p>A modern weather web app with API integration and responsive UI.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A personal portfolio showcasing skills, projects, and contact info.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Zoo Game</h3>
+            <p>A fun mini-game built using unity and unity assests.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section reveal">
+    <h2>Contact Me</h2>
+
+    <form id="contact-form-id">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div id="form-message"></div>
+</section>
+
+<footer>
+    © 2025 Sneha Kumari Sah | Designed with ❤️
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
